@@ -1,13 +1,22 @@
-## Magic-8-ball that shakes built with HTML, CSS, and Javascript.
+# Shake Magic 8 Ball
 
+A Magic 8 Ball fortune-telling toy page. A cartoon girl shakes the ball to answer yes-or-no questions: type a question, tap the SHAKE button under the question, and the ball shakes and reveals an answer.
 
-#### Need to add mobile capability
+## Live site
 
+Try it live: https://shake-magic-8-ball-kam.netlify.app/
 
-https://shake-magic-8-ball.netlify.app/
+## Screenshot
 
+![Screenshot of the live Shake Magic 8 Ball page](https://image.thum.io/get/width/1200/https://shake-magic-8-ball-kam.netlify.app/)
 
+## How to use
 
+1. Type a yes-or-no question in the question box.
+2. Tap SHAKE.
+3. Watch the ball shake and read the answer it shows.
 
+## Files
 
-![8ball](https://user-images.githubusercontent.com/24884380/163884648-3fb10c8d-7e5c-4597-853f-e12a5d33eba4.jpg)
+- `index.html` — the self-contained Shake Magic 8 Ball page.
+- `index-old.html` — the original page from the earlier version of this repository, preserved here.
